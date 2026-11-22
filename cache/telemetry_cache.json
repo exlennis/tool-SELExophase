@@ -1,7 +1,7 @@
 {
   "schema": "selfexophase-cache/v1",
   "player_id": "5143228",
-  "retrieved_at": "2026-11-21T18:53:23+00:00",
+  "retrieved_at": "2026-11-22T05:50:26+00:00",
   "games": [
     {
       "master_id": 343505,
@@ -3221,7 +3221,7 @@
       "m_earned_awards": null,
       "m_possible_awards": null,
       "m_completion_date": null,
-      "earned_exp": 6684,
+      "earned_exp": 6682,
       "earned_bronze": null,
       "earned_silver": null,
       "earned_gold": null,
@@ -3749,7 +3749,7 @@
       "m_earned_awards": null,
       "m_possible_awards": null,
       "m_completion_date": null,
-      "earned_exp": 5765,
+      "earned_exp": 5762,
       "earned_bronze": null,
       "earned_silver": null,
       "earned_gold": null,
@@ -3969,7 +3969,7 @@
       "m_earned_awards": null,
       "m_possible_awards": null,
       "m_completion_date": null,
-      "earned_exp": 2957,
+      "earned_exp": 2956,
       "earned_bronze": null,
       "earned_silver": null,
       "earned_gold": null,
