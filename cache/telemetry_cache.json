@@ -1,22 +1,22 @@
 {
   "schema": "selfexophase-cache/v1",
   "player_id": "5143228",
-  "retrieved_at": "2026-11-22T05:50:26+00:00",
+  "retrieved_at": "2026-11-22T19:14:18+00:00",
   "games": [
     {
       "master_id": 343505,
       "master_playerid": 5143229,
-      "earned_awards": 12,
+      "earned_awards": 18,
       "completion_date": 0,
       "beaten": null,
       "mythic_date": null,
-      "lastplayed": 1795222532,
-      "playtime": "54h 39m",
+      "lastplayed": 1795341696,
+      "playtime": "83h 10m",
       "privacy_level": null,
       "m_earned_awards": null,
       "m_possible_awards": null,
       "m_completion_date": null,
-      "earned_exp": 871,
+      "earned_exp": 1468,
       "earned_bronze": null,
       "earned_silver": null,
       "earned_gold": null,
@@ -25,18 +25,18 @@
       "privacy": "game-visible",
       "status": "partial",
       "completion_information": false,
-      "percent": 23.0,
+      "percent": 34.0,
       "lastunlock": 0,
       "firstplayed": 0,
       "completion_date_utc": 0,
-      "lastplayed_utc": 1795222532,
+      "lastplayed_utc": 1795341696,
       "total_awards": 52,
       "resource_standard": "https://m.exophase.com/steam/games/m/j7be84.png?3500d7bc4291e2a1ede060e8b32ff7d9",
       "resource_small": "https://m.exophase.com/steam/games/s/j7be84.png?3500d7bc4291e2a1ede060e8b32ff7d9",
       "resource_tile": "https://m.exophase.com/steam/games/t/j7be84.png?3500d7bc4291e2a1ede060e8b32ff7d9",
       "playtimeUnits": {
-        "hours": 54,
-        "minutes": 39
+        "hours": 83,
+        "minutes": 10
       },
       "meta": {
         "master_id": 343505,
@@ -225,7 +225,7 @@
       "m_earned_awards": null,
       "m_possible_awards": null,
       "m_completion_date": null,
-      "earned_exp": 3648,
+      "earned_exp": 3649,
       "earned_bronze": 22,
       "earned_silver": 9,
       "earned_gold": 4,
@@ -16978,7 +16978,7 @@
       "beaten": null,
       "mythic_date": null,
       "lastplayed": 0,
-      "playtime": "1m",
+      "playtime": "16m",
       "privacy_level": null,
       "m_earned_awards": null,
       "m_possible_awards": null,
@@ -17003,7 +17003,7 @@
       "resource_tile": "https://m.exophase.com/steam/games/t/d8d836.png?0b4c1ff8906c2920168c3d03c70455a5",
       "playtimeUnits": {
         "hours": 0,
-        "minutes": 1
+        "minutes": 16
       },
       "meta": {
         "master_id": 159156,

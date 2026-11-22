@@ -2,12 +2,12 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-11-22T05:50:27+00:00",
-    "source_retrieved_at": "2026-11-22T05:50:26+00:00",
+    "last_updated": "2026-11-22T19:14:18+00:00",
+    "source_retrieved_at": "2026-11-22T19:14:18+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "e0c19b4a8f21bd630a9dc97bc82943ff9cd7da55183b8c3c16c0aebb6961d8d2",
+    "snapshot_sha256": "0e2876f014df01f1a921bf0b6a144d32216db1af011bb1b5aaf3766b14a795f1",
     "total_games": 318,
-    "total_known_hours": 3242.317,
+    "total_known_hours": 3271.083,
     "unknown_playtime_count": 237,
     "played_evidence_count": 176
   },
@@ -237,6 +237,26 @@
       "artwork": "output/art/nintendo-j01ebb3-f5e87661a3399b5e22064dca.png"
     },
     {
+      "id": "5143229:343505",
+      "source_player_id": "5143229",
+      "source_game_id": "343505",
+      "title": "Hollow Knight: Silksong",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 4990,
+      "hours": 83.167,
+      "earned_awards": 18,
+      "total_awards": 52,
+      "achievement_completion_percent": 34.0,
+      "last_played": "2026-11-22T10:01:36+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
+      "igdb_url": null,
+      "artwork": "output/art/steam-j7be84-3500d7bc4291e2a1ede060e8.png"
+    },
+    {
       "id": "5315298:522755",
       "source_player_id": "5315298",
       "source_game_id": "522755",
@@ -275,26 +295,6 @@
       "source_url": "https://www.exophase.com/game/hades-ii-steam/achievements/#5143229",
       "igdb_url": "https://www.igdb.com/games/hades-ii",
       "artwork": "output/art/steam-b86b683-585931920547b24a21e96aae.png"
-    },
-    {
-      "id": "5143229:343505",
-      "source_player_id": "5143229",
-      "source_game_id": "343505",
-      "title": "Hollow Knight: Silksong",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 3279,
-      "hours": 54.65,
-      "earned_awards": 12,
-      "total_awards": 52,
-      "achievement_completion_percent": 23.0,
-      "last_played": "2026-11-21T00:55:32+00:00",
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
-      "igdb_url": null,
-      "artwork": "output/art/steam-j7be84-3500d7bc4291e2a1ede060e8.png"
     },
     {
       "id": "5143229:333015",
@@ -898,6 +898,26 @@
       "artwork": "output/art/xbox-7g7dd-31c459ccf589a2d06535c9d5.png"
     },
     {
+      "id": "5143229:159156",
+      "source_player_id": "5143229",
+      "source_game_id": "159156",
+      "title": "Sekiro: Shadows Die Twice",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 16,
+      "hours": 0.267,
+      "earned_awards": 0,
+      "total_awards": 34,
+      "achievement_completion_percent": 0.0,
+      "last_played": null,
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/sekiro-shadows-die-twice-steam/achievements/#5143229",
+      "igdb_url": "https://www.igdb.com/games/sekiro-shadows-die-twice",
+      "artwork": "output/art/steam-d8d836-0b4c1ff8906c2920168c3d03.png"
+    },
+    {
       "id": "5315275:546497",
       "source_player_id": "5315275",
       "source_game_id": "546497",
@@ -1476,26 +1496,6 @@
       "source_url": "https://www.exophase.com/game/prince-of-persia-the-sands-of-time-retro/achievements/#5315275",
       "igdb_url": "https://www.igdb.com/games/prince-of-persia-the-sands-of-time",
       "artwork": "output/art/retro-j1583d-bba5b8a43732a1d9389eb7a3.png"
-    },
-    {
-      "id": "5143229:159156",
-      "source_player_id": "5143229",
-      "source_game_id": "159156",
-      "title": "Sekiro: Shadows Die Twice",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 1,
-      "hours": 0.017,
-      "earned_awards": 0,
-      "total_awards": 34,
-      "achievement_completion_percent": 0.0,
-      "last_played": null,
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/sekiro-shadows-die-twice-steam/achievements/#5143229",
-      "igdb_url": "https://www.igdb.com/games/sekiro-shadows-die-twice",
-      "artwork": "output/art/steam-d8d836-0b4c1ff8906c2920168c3d03.png"
     },
     {
       "id": "5315275:21886",
