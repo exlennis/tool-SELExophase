@@ -2,14 +2,14 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-11-22T19:14:18+00:00",
-    "source_retrieved_at": "2026-11-22T19:14:18+00:00",
+    "last_updated": "2026-12-05T06:50:22+00:00",
+    "source_retrieved_at": "2026-12-05T06:50:21+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "0e2876f014df01f1a921bf0b6a144d32216db1af011bb1b5aaf3766b14a795f1",
-    "total_games": 318,
-    "total_known_hours": 3271.083,
+    "snapshot_sha256": "5df4974280b0c5fe95e07fd7bb36f4586434693a65cce81f8c0af434fdebcba6",
+    "total_games": 320,
+    "total_known_hours": 3422.65,
     "unknown_playtime_count": 237,
-    "played_evidence_count": 176
+    "played_evidence_count": 178
   },
   "games": [
     {
@@ -114,6 +114,26 @@
       "source_url": "https://www.exophase.com/game/the-legend-of-zelda-breath-of-the-wild-nintendo/#5315298",
       "igdb_url": "https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild",
       "artwork": "output/art/nintendo-55b30gb-f5e87661a3399b5e22064dca.png"
+    },
+    {
+      "id": "5143229:343505",
+      "source_player_id": "5143229",
+      "source_game_id": "343505",
+      "title": "Hollow Knight: Silksong",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 12564,
+      "hours": 209.4,
+      "earned_awards": 49,
+      "total_awards": 52,
+      "achievement_completion_percent": 94.0,
+      "last_played": "2026-12-04T10:11:32+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
+      "igdb_url": null,
+      "artwork": "output/art/steam-j7be84-3500d7bc4291e2a1ede060e8.png"
     },
     {
       "id": "5315298:522956",
@@ -237,26 +257,6 @@
       "artwork": "output/art/nintendo-j01ebb3-f5e87661a3399b5e22064dca.png"
     },
     {
-      "id": "5143229:343505",
-      "source_player_id": "5143229",
-      "source_game_id": "343505",
-      "title": "Hollow Knight: Silksong",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 4990,
-      "hours": 83.167,
-      "earned_awards": 18,
-      "total_awards": 52,
-      "achievement_completion_percent": 34.0,
-      "last_played": "2026-11-22T10:01:36+00:00",
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
-      "igdb_url": null,
-      "artwork": "output/art/steam-j7be84-3500d7bc4291e2a1ede060e8.png"
-    },
-    {
       "id": "5315298:522755",
       "source_player_id": "5315298",
       "source_game_id": "522755",
@@ -305,12 +305,12 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 3226,
-      "hours": 53.767,
-      "earned_awards": 16,
+      "playtime_minutes": 4018,
+      "hours": 66.967,
+      "earned_awards": 28,
       "total_awards": 37,
-      "achievement_completion_percent": 43.0,
-      "last_played": "2026-11-03T07:00:03+00:00",
+      "achievement_completion_percent": 75.0,
+      "last_played": "2026-11-26T16:16:01+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/ori-and-the-will-of-the-wisps-steam/achievements/#5143229",
       "igdb_url": "https://www.igdb.com/games/ori-and-the-will-of-the-wisps",
@@ -436,6 +436,26 @@
       "source_url": "https://www.exophase.com/game/super-mario-odyssey-nintendo/#5315298",
       "igdb_url": "https://www.igdb.com/games/super-mario-odyssey",
       "artwork": "output/art/nintendo-ee81034-f5e87661a3399b5e22064dca.png"
+    },
+    {
+      "id": "5143229:18390",
+      "source_player_id": "5143229",
+      "source_game_id": "18390",
+      "title": "Dead Cells",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 945,
+      "hours": 15.75,
+      "earned_awards": 59,
+      "total_awards": 121,
+      "achievement_completion_percent": 48.0,
+      "last_played": "2026-12-03T09:16:31+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/dead-cells-steam/achievements/#5143229",
+      "igdb_url": null,
+      "artwork": "output/art/steam-e4gb4-3dec5e1d3f8ba68413e9e55c.png"
     },
     {
       "id": "5315298:522748",
@@ -618,26 +638,6 @@
       "artwork": "output/art/psn-4003e5g-ccbe770eddffecb9eb64f409.png"
     },
     {
-      "id": "5143229:18390",
-      "source_player_id": "5143229",
-      "source_game_id": "18390",
-      "title": "Dead Cells",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 349,
-      "hours": 5.817,
-      "earned_awards": 46,
-      "total_awards": 121,
-      "achievement_completion_percent": 38.0,
-      "last_played": "2026-11-17T11:37:42+00:00",
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/dead-cells-steam/achievements/#5143229",
-      "igdb_url": null,
-      "artwork": "output/art/steam-e4gb4-3dec5e1d3f8ba68413e9e55c.png"
-    },
-    {
       "id": "5315298:526957",
       "source_player_id": "5315298",
       "source_game_id": "526957",
@@ -746,8 +746,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 175,
-      "hours": 2.917,
+      "playtime_minutes": 178,
+      "hours": 2.967,
       "earned_awards": 0,
       "total_awards": 24,
       "achievement_completion_percent": 0.0,
@@ -776,6 +776,26 @@
       "source_url": null,
       "igdb_url": "https://www.igdb.com/games/the-legend-of-sword-and-fairy",
       "artwork": "output/art/steam-gj11bj7-eeba944270998cefc89b142e.png"
+    },
+    {
+      "id": "5143229:558565",
+      "source_player_id": "5143229",
+      "source_game_id": "558565",
+      "title": "Thronefall",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 94,
+      "hours": 1.567,
+      "earned_awards": 3,
+      "total_awards": 57,
+      "achievement_completion_percent": 5.0,
+      "last_played": "2026-12-02T19:26:58+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/thronefall-steam/achievements/#5143229",
+      "igdb_url": "https://www.igdb.com/games/thronefall",
+      "artwork": "output/art/steam-404j10j-1c29604cf91ef05995aff5f6.png"
     },
     {
       "id": "5143229:630342",
@@ -838,6 +858,26 @@
       "artwork": "output/art/retro-4g1d4-89c194cc64296dfb0ddd2b62.png"
     },
     {
+      "id": "5143229:159156",
+      "source_player_id": "5143229",
+      "source_game_id": "159156",
+      "title": "Sekiro: Shadows Die Twice",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 46,
+      "hours": 0.767,
+      "earned_awards": 1,
+      "total_awards": 34,
+      "achievement_completion_percent": 2.0,
+      "last_played": "2026-11-30T01:55:33+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/sekiro-shadows-die-twice-steam/achievements/#5143229",
+      "igdb_url": "https://www.igdb.com/games/sekiro-shadows-die-twice",
+      "artwork": "output/art/steam-d8d836-0b4c1ff8906c2920168c3d03.png"
+    },
+    {
       "id": "5143229:600778",
       "source_player_id": "5143229",
       "source_game_id": "600778",
@@ -855,7 +895,7 @@
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/cairn-steam/achievements/#5143229",
       "igdb_url": "https://www.igdb.com/games/cairn--3",
-      "artwork": "output/art/steam-40356d8-4cfc7bcfdf6495736e9cd615.png"
+      "artwork": "output/art/steam-40356d8-e50d348d406365f34ff1cb8b.png"
     },
     {
       "id": "5315298:522931",
@@ -896,26 +936,6 @@
       "source_url": "https://www.exophase.com/game/minecraft-pe-ios-xbox/achievements/#5315274",
       "igdb_url": "https://www.igdb.com/games/minecraft--1",
       "artwork": "output/art/xbox-7g7dd-31c459ccf589a2d06535c9d5.png"
-    },
-    {
-      "id": "5143229:159156",
-      "source_player_id": "5143229",
-      "source_game_id": "159156",
-      "title": "Sekiro: Shadows Die Twice",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 16,
-      "hours": 0.267,
-      "earned_awards": 0,
-      "total_awards": 34,
-      "achievement_completion_percent": 0.0,
-      "last_played": null,
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/sekiro-shadows-die-twice-steam/achievements/#5143229",
-      "igdb_url": "https://www.igdb.com/games/sekiro-shadows-die-twice",
-      "artwork": "output/art/steam-d8d836-0b4c1ff8906c2920168c3d03.png"
     },
     {
       "id": "5315275:546497",
@@ -1049,13 +1069,53 @@
       "playtime_minutes": 4,
       "hours": 0.067,
       "earned_awards": 0,
-      "total_awards": 61,
+      "total_awards": 68,
       "achievement_completion_percent": 0.0,
       "last_played": null,
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/qun-xia-chuan-xing-cun-zhe-steam/achievements/#5143229",
       "igdb_url": null,
       "artwork": "output/art/steam-bg013jd-f4dfde4fdbf8dff2b81fdc77.png"
+    },
+    {
+      "id": "5143229:478181",
+      "source_player_id": "5143229",
+      "source_game_id": "478181",
+      "title": "DAVE THE DIVER",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 3,
+      "hours": 0.05,
+      "earned_awards": 0,
+      "total_awards": 56,
+      "achievement_completion_percent": 0.0,
+      "last_played": null,
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/dave-the-diver-steam/achievements/#5143229",
+      "igdb_url": "https://www.igdb.com/games/dave-the-diver",
+      "artwork": "output/art/steam-gj36eg1-0c3f0ce2efccb6be014033d4.png"
+    },
+    {
+      "id": "5315275:150718",
+      "source_player_id": "5315275",
+      "source_game_id": "150718",
+      "title": "Prince of Persia: The Sands of Time",
+      "service": "retro",
+      "platforms": [
+        "PS2"
+      ],
+      "playtime_minutes": 3,
+      "hours": 0.05,
+      "earned_awards": 0,
+      "total_awards": 47,
+      "achievement_completion_percent": 0.0,
+      "last_played": "2026-12-02T10:33:48+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/prince-of-persia-the-sands-of-time-retro/achievements/#5315275",
+      "igdb_url": "https://www.igdb.com/games/prince-of-persia-the-sands-of-time",
+      "artwork": "output/art/retro-j1583d-bba5b8a43732a1d9389eb7a3.png"
     },
     {
       "id": "5315275:22765",
@@ -1476,26 +1536,6 @@
       "source_url": "https://www.exophase.com/game/pokemon-diamond-version-retro/achievements/#5315275",
       "igdb_url": "https://www.igdb.com/games/pokemon-diamond-version",
       "artwork": "output/art/retro-11jg0b-a52627dc4c8af07acca59b7c.png"
-    },
-    {
-      "id": "5315275:150718",
-      "source_player_id": "5315275",
-      "source_game_id": "150718",
-      "title": "Prince of Persia: The Sands of Time",
-      "service": "retro",
-      "platforms": [
-        "PS2"
-      ],
-      "playtime_minutes": 1,
-      "hours": 0.017,
-      "earned_awards": 0,
-      "total_awards": 47,
-      "achievement_completion_percent": 0.0,
-      "last_played": "2026-10-26T05:42:39+00:00",
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/prince-of-persia-the-sands-of-time-retro/achievements/#5315275",
-      "igdb_url": "https://www.igdb.com/games/prince-of-persia-the-sands-of-time",
-      "artwork": "output/art/retro-j1583d-bba5b8a43732a1d9389eb7a3.png"
     },
     {
       "id": "5315275:21886",
@@ -1977,13 +2017,13 @@
       "playtime_minutes": null,
       "hours": null,
       "earned_awards": 3,
-      "total_awards": 53,
-      "achievement_completion_percent": 5.0,
+      "total_awards": 63,
+      "achievement_completion_percent": 4.0,
       "last_played": "2014-02-06T10:55:27+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/banana-kong-apple/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/banana-kong",
-      "artwork": "output/art/apple-35135g8-0bd6eb3de65b4567649616a1.png"
+      "artwork": "output/art/apple-35135g8-c2fe0f07bf5658e153143888.png"
     },
     {
       "id": "5315278:714910",
@@ -2554,26 +2594,6 @@
       "source_url": "https://www.exophase.com/game/cut-the-rope-remastered-apple/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/cut-the-rope-remastered",
       "artwork": "output/art/apple-ee0d38b-854c8a139fed3401aefcc951.png"
-    },
-    {
-      "id": "5143229:478181",
-      "source_player_id": "5143229",
-      "source_game_id": "478181",
-      "title": "DAVE THE DIVER",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": null,
-      "hours": null,
-      "earned_awards": 0,
-      "total_awards": 56,
-      "achievement_completion_percent": 0.0,
-      "last_played": null,
-      "activity_status": "unknown",
-      "source_url": "https://www.exophase.com/game/dave-the-diver-steam/achievements/#5143229",
-      "igdb_url": "https://www.igdb.com/games/dave-the-diver",
-      "artwork": "output/art/steam-gj36eg1-0c3f0ce2efccb6be014033d4.png"
     },
     {
       "id": "5315278:716118",
@@ -3450,7 +3470,7 @@
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/japanese-rural-life-adventure-apple/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/japanese-rural-life-adventure",
-      "artwork": "output/art/apple-dg7j0b0-a9cd19863a62082e078202e8.png"
+      "artwork": "output/art/apple-dg7j0b0-4b3879f22a6dab4a28e6f42d.png"
     },
     {
       "id": "5315278:794607",
@@ -3874,13 +3894,13 @@
       "playtime_minutes": null,
       "hours": null,
       "earned_awards": 17,
-      "total_awards": 83,
-      "achievement_completion_percent": 20.0,
+      "total_awards": 89,
+      "achievement_completion_percent": 19.0,
       "last_played": "2025-11-13T14:06:34+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/mini-motorways-apple-2/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/mini-motorways",
-      "artwork": "output/art/apple-35137e4-14f8d1ac96e8654997332abb.png"
+      "artwork": "output/art/apple-35137e4-0776f7514e4d941f0b447f8b.png"
     },
     {
       "id": "5315278:714136",
@@ -4251,6 +4271,27 @@
       "artwork": "output/art/apple-550e761-ee73c22c32d2d4b578411806.png"
     },
     {
+      "id": "5315278:1036656",
+      "source_player_id": "5315278",
+      "source_game_id": "1036656",
+      "title": "Plants vs. Zombies: Replanted",
+      "service": "apple",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "playtime_minutes": null,
+      "hours": null,
+      "earned_awards": 0,
+      "total_awards": 37,
+      "achievement_completion_percent": 0.0,
+      "last_played": "2026-12-03T13:02:57+00:00",
+      "activity_status": "unknown",
+      "source_url": "https://www.exophase.com/game/plants-vs-zombies-replanted-apple/achievements/#5315278",
+      "igdb_url": null,
+      "artwork": null
+    },
+    {
       "id": "5315278:715433",
       "source_player_id": "5315278",
       "source_game_id": "715433",
@@ -4390,6 +4431,27 @@
       "source_url": "https://www.exophase.com/game/powerwash-simulator-apple/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/powerwash-simulator",
       "artwork": "output/art/apple-6731b84-be2f609a3320a1e6a493f103.png"
+    },
+    {
+      "id": "5315278:1036651",
+      "source_player_id": "5315278",
+      "source_game_id": "1036651",
+      "title": "Prince of Persia Lost Crown+",
+      "service": "apple",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "playtime_minutes": null,
+      "hours": null,
+      "earned_awards": 0,
+      "total_awards": 40,
+      "achievement_completion_percent": 0.0,
+      "last_played": "2026-12-02T19:36:04+00:00",
+      "activity_status": "unknown",
+      "source_url": "https://www.exophase.com/game/prince-of-persia-lost-crown-apple/achievements/#5315278",
+      "igdb_url": null,
+      "artwork": "output/art/apple-e3b15d8-3114271a039717724c177d29.png"
     },
     {
       "id": "5315278:794614",
@@ -5861,26 +5923,6 @@
       "artwork": "output/art/apple-136bb37-d268644f97bdc94326d41788.png"
     },
     {
-      "id": "5143229:558565",
-      "source_player_id": "5143229",
-      "source_game_id": "558565",
-      "title": "Thronefall",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": null,
-      "hours": null,
-      "earned_awards": 0,
-      "total_awards": 57,
-      "achievement_completion_percent": 0.0,
-      "last_played": null,
-      "activity_status": "unknown",
-      "source_url": "https://www.exophase.com/game/thronefall-steam/achievements/#5143229",
-      "igdb_url": "https://www.igdb.com/games/thronefall",
-      "artwork": "output/art/steam-404j10j-c88f7ce3d45802d3ddf06ceb.png"
-    },
-    {
       "id": "5315278:811870",
       "source_player_id": "5315278",
       "source_game_id": "811870",
@@ -5952,10 +5994,10 @@
       ],
       "playtime_minutes": null,
       "hours": null,
-      "earned_awards": 1,
+      "earned_awards": 9,
       "total_awards": 60,
-      "achievement_completion_percent": 1.0,
-      "last_played": "2026-10-29T12:33:43+00:00",
+      "achievement_completion_percent": 15.0,
+      "last_played": "2026-12-04T11:26:04+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/tomb-of-the-mask-apple-2/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/tomb-of-the-mask",
