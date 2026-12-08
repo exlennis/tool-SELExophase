@@ -2,14 +2,14 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-12-05T06:50:22+00:00",
-    "source_retrieved_at": "2026-12-05T06:50:21+00:00",
+    "last_updated": "2026-12-08T01:35:53+00:00",
+    "source_retrieved_at": "2026-12-08T01:35:53+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "5df4974280b0c5fe95e07fd7bb36f4586434693a65cce81f8c0af434fdebcba6",
-    "total_games": 320,
-    "total_known_hours": 3422.65,
+    "snapshot_sha256": "28a6394a40a7dbe790b050c8b32b0be1d3d5be8b108df3d10b85a2f064ac7354",
+    "total_games": 321,
+    "total_known_hours": 3445.667,
     "unknown_playtime_count": 237,
-    "played_evidence_count": 178
+    "played_evidence_count": 179
   },
   "games": [
     {
@@ -124,12 +124,12 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 12564,
-      "hours": 209.4,
-      "earned_awards": 49,
+      "playtime_minutes": 13849,
+      "hours": 230.817,
+      "earned_awards": 50,
       "total_awards": 52,
-      "achievement_completion_percent": 94.0,
-      "last_played": "2026-12-04T10:11:32+00:00",
+      "achievement_completion_percent": 96.0,
+      "last_played": "2026-12-06T08:04:15+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
       "igdb_url": null,
@@ -164,8 +164,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 7740,
-      "hours": 129.0,
+      "playtime_minutes": 7753,
+      "hours": 129.217,
       "earned_awards": 115,
       "total_awards": 158,
       "achievement_completion_percent": 72.0,
@@ -446,12 +446,12 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 945,
-      "hours": 15.75,
-      "earned_awards": 59,
+      "playtime_minutes": 1015,
+      "hours": 16.917,
+      "earned_awards": 67,
       "total_awards": 121,
-      "achievement_completion_percent": 48.0,
-      "last_played": "2026-12-03T09:16:31+00:00",
+      "achievement_completion_percent": 55.0,
+      "last_played": "2026-12-06T20:03:01+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/dead-cells-steam/achievements/#5143229",
       "igdb_url": null,
@@ -936,6 +936,26 @@
       "source_url": "https://www.exophase.com/game/minecraft-pe-ios-xbox/achievements/#5315274",
       "igdb_url": "https://www.igdb.com/games/minecraft--1",
       "artwork": "output/art/xbox-7g7dd-31c459ccf589a2d06535c9d5.png"
+    },
+    {
+      "id": "5143229:23452",
+      "source_player_id": "5143229",
+      "source_game_id": "23452",
+      "title": "Celeste",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 13,
+      "hours": 0.217,
+      "earned_awards": 0,
+      "total_awards": 32,
+      "achievement_completion_percent": 0.0,
+      "last_played": null,
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/celeste-steam/achievements/#5143229",
+      "igdb_url": null,
+      "artwork": "output/art/steam-4g3g5-84cb17262c74b7fc07387ca9.png"
     },
     {
       "id": "5315275:546497",
