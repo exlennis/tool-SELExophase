@@ -2,12 +2,12 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-12-08T01:35:53+00:00",
-    "source_retrieved_at": "2026-12-08T01:35:53+00:00",
+    "last_updated": "2026-12-13T04:05:07+00:00",
+    "source_retrieved_at": "2026-12-13T04:05:07+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "28a6394a40a7dbe790b050c8b32b0be1d3d5be8b108df3d10b85a2f064ac7354",
+    "snapshot_sha256": "4bb9cf6c34f653a34ee93fb77b776d1a1bb75bda0d89160c84cc72fa2e635636",
     "total_games": 321,
-    "total_known_hours": 3445.667,
+    "total_known_hours": 3477.783,
     "unknown_playtime_count": 237,
     "played_evidence_count": 179
   },
@@ -95,6 +95,26 @@
       "artwork": "output/art/nintendo-8j46djb-f5e87661a3399b5e22064dca.png"
     },
     {
+      "id": "5143229:343505",
+      "source_player_id": "5143229",
+      "source_game_id": "343505",
+      "title": "Hollow Knight: Silksong",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 15639,
+      "hours": 260.65,
+      "earned_awards": 50,
+      "total_awards": 56,
+      "achievement_completion_percent": 89.0,
+      "last_played": "2026-12-06T08:04:15+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
+      "igdb_url": null,
+      "artwork": "output/art/steam-j7be84-bc93769c6e7e4e35ea25b8b2.png"
+    },
+    {
       "id": "5315298:522774",
       "source_player_id": "5315298",
       "source_game_id": "522774",
@@ -114,26 +134,6 @@
       "source_url": "https://www.exophase.com/game/the-legend-of-zelda-breath-of-the-wild-nintendo/#5315298",
       "igdb_url": "https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild",
       "artwork": "output/art/nintendo-55b30gb-f5e87661a3399b5e22064dca.png"
-    },
-    {
-      "id": "5143229:343505",
-      "source_player_id": "5143229",
-      "source_game_id": "343505",
-      "title": "Hollow Knight: Silksong",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 13849,
-      "hours": 230.817,
-      "earned_awards": 50,
-      "total_awards": 52,
-      "achievement_completion_percent": 96.0,
-      "last_played": "2026-12-06T08:04:15+00:00",
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
-      "igdb_url": null,
-      "artwork": "output/art/steam-j7be84-3500d7bc4291e2a1ede060e8.png"
     },
     {
       "id": "5315298:522956",
@@ -365,8 +365,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 1818,
-      "hours": 30.3,
+      "playtime_minutes": 1839,
+      "hours": 30.65,
       "earned_awards": 46,
       "total_awards": 49,
       "achievement_completion_percent": 93.0,
@@ -446,8 +446,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 1015,
-      "hours": 16.917,
+      "playtime_minutes": 1032,
+      "hours": 17.2,
       "earned_awards": 67,
       "total_awards": 121,
       "achievement_completion_percent": 55.0,
@@ -786,8 +786,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 94,
-      "hours": 1.567,
+      "playtime_minutes": 96,
+      "hours": 1.6,
       "earned_awards": 3,
       "total_awards": 57,
       "achievement_completion_percent": 5.0,
@@ -836,6 +836,46 @@
       "source_url": "https://www.exophase.com/game/castlevania-symphony-of-the-night-retro/achievements/#5315275",
       "igdb_url": "https://www.igdb.com/games/castlevania-symphony-of-the-night",
       "artwork": "output/art/retro-egbdd5-6429850dbf68780e993e9e0f.png"
+    },
+    {
+      "id": "5143229:478181",
+      "source_player_id": "5143229",
+      "source_game_id": "478181",
+      "title": "DAVE THE DIVER",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 58,
+      "hours": 0.967,
+      "earned_awards": 1,
+      "total_awards": 56,
+      "achievement_completion_percent": 1.0,
+      "last_played": "2026-12-08T14:45:24+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/dave-the-diver-steam/achievements/#5143229",
+      "igdb_url": "https://www.igdb.com/games/dave-the-diver",
+      "artwork": "output/art/steam-gj36eg1-0c3f0ce2efccb6be014033d4.png"
+    },
+    {
+      "id": "5143229:23452",
+      "source_player_id": "5143229",
+      "source_game_id": "23452",
+      "title": "Celeste",
+      "service": "steam",
+      "platforms": [
+        "Steam"
+      ],
+      "playtime_minutes": 55,
+      "hours": 0.917,
+      "earned_awards": 0,
+      "total_awards": 32,
+      "achievement_completion_percent": 0.0,
+      "last_played": null,
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/celeste-steam/achievements/#5143229",
+      "igdb_url": null,
+      "artwork": "output/art/steam-4g3g5-84cb17262c74b7fc07387ca9.png"
     },
     {
       "id": "5315275:22626",
@@ -929,33 +969,13 @@
       "playtime_minutes": 16,
       "hours": 0.267,
       "earned_awards": 0,
-      "total_awards": 133,
+      "total_awards": 134,
       "achievement_completion_percent": 0,
       "last_played": "2026-10-17T13:38:57+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/minecraft-pe-ios-xbox/achievements/#5315274",
       "igdb_url": "https://www.igdb.com/games/minecraft--1",
       "artwork": "output/art/xbox-7g7dd-31c459ccf589a2d06535c9d5.png"
-    },
-    {
-      "id": "5143229:23452",
-      "source_player_id": "5143229",
-      "source_game_id": "23452",
-      "title": "Celeste",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 13,
-      "hours": 0.217,
-      "earned_awards": 0,
-      "total_awards": 32,
-      "achievement_completion_percent": 0.0,
-      "last_played": null,
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/celeste-steam/achievements/#5143229",
-      "igdb_url": null,
-      "artwork": "output/art/steam-4g3g5-84cb17262c74b7fc07387ca9.png"
     },
     {
       "id": "5315275:546497",
@@ -1096,26 +1116,6 @@
       "source_url": "https://www.exophase.com/game/qun-xia-chuan-xing-cun-zhe-steam/achievements/#5143229",
       "igdb_url": null,
       "artwork": "output/art/steam-bg013jd-f4dfde4fdbf8dff2b81fdc77.png"
-    },
-    {
-      "id": "5143229:478181",
-      "source_player_id": "5143229",
-      "source_game_id": "478181",
-      "title": "DAVE THE DIVER",
-      "service": "steam",
-      "platforms": [
-        "Steam"
-      ],
-      "playtime_minutes": 3,
-      "hours": 0.05,
-      "earned_awards": 0,
-      "total_awards": 56,
-      "achievement_completion_percent": 0.0,
-      "last_played": null,
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/dave-the-diver-steam/achievements/#5143229",
-      "igdb_url": "https://www.igdb.com/games/dave-the-diver",
-      "artwork": "output/art/steam-gj36eg1-0c3f0ce2efccb6be014033d4.png"
     },
     {
       "id": "5315275:150718",
