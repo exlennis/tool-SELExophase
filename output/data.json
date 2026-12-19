@@ -2,14 +2,14 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-12-14T03:31:29+00:00",
-    "source_retrieved_at": "2026-12-14T03:31:29+00:00",
+    "last_updated": "2026-12-19T16:45:10+00:00",
+    "source_retrieved_at": "2026-12-19T16:45:09+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "f47e0908df6b5f6215f9816c27301a21270c10aaa8912635298efe3082e1c10e",
-    "total_games": 321,
-    "total_known_hours": 3482.183,
+    "snapshot_sha256": "69f4b194029fb716482da01bd080ced8b01ee30119d7615fcccff6c005137446",
+    "total_games": 322,
+    "total_known_hours": 3492.967,
     "unknown_playtime_count": 237,
-    "played_evidence_count": 179
+    "played_evidence_count": 181
   },
   "games": [
     {
@@ -103,12 +103,12 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 15903,
-      "hours": 265.05,
-      "earned_awards": 51,
+      "playtime_minutes": 16540,
+      "hours": 275.667,
+      "earned_awards": 54,
       "total_awards": 56,
-      "achievement_completion_percent": 91.0,
-      "last_played": "2026-12-12T22:40:28+00:00",
+      "achievement_completion_percent": 96.0,
+      "last_played": "2026-12-18T08:13:43+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/hollow-knight-silksong-steam/achievements/#5143229",
       "igdb_url": null,
@@ -846,8 +846,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 58,
-      "hours": 0.967,
+      "playtime_minutes": 67,
+      "hours": 1.117,
       "earned_awards": 1,
       "total_awards": 56,
       "achievement_completion_percent": 1.0,
@@ -1476,6 +1476,26 @@
       "source_url": "https://www.exophase.com/game/pokemon-leafgreen-version-retro/achievements/#5315275",
       "igdb_url": "https://www.igdb.com/games/pokemon-leafgreen-version",
       "artwork": "output/art/retro-b5610-60e8f8510b0061eb67aa380f.png"
+    },
+    {
+      "id": "5315275:396559",
+      "source_player_id": "5315275",
+      "source_game_id": "396559",
+      "title": "Pokemon Mystery Dungeon: Explorers of Time",
+      "service": "retro",
+      "platforms": [
+        "NDS"
+      ],
+      "playtime_minutes": 1,
+      "hours": 0.017,
+      "earned_awards": 0,
+      "total_awards": 0,
+      "achievement_completion_percent": 0,
+      "last_played": "2026-12-19T05:47:14+00:00",
+      "activity_status": "played",
+      "source_url": null,
+      "igdb_url": null,
+      "artwork": "output/art/retro-353gjjd-9392008c68b66386ec4b4515.png"
     },
     {
       "id": "5315275:22630",
@@ -4058,13 +4078,13 @@
       "playtime_minutes": null,
       "hours": null,
       "earned_awards": 0,
-      "total_awards": 75,
+      "total_awards": 84,
       "achievement_completion_percent": 0.0,
       "last_played": "2026-10-05T07:25:38+00:00",
       "activity_status": "unknown",
       "source_url": "https://www.exophase.com/game/oceanhorn-3-apple/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/oceanhorn-3-legend-of-the-shadow-sea",
-      "artwork": "output/art/apple-j64g837-c7b818bb3ff963bb3894c8ad.png"
+      "artwork": "output/art/apple-j64g837-35267d105f0c10ff6b221f2e.png"
     },
     {
       "id": "5315278:724303",
@@ -4302,11 +4322,11 @@
       ],
       "playtime_minutes": null,
       "hours": null,
-      "earned_awards": 0,
+      "earned_awards": 1,
       "total_awards": 37,
-      "achievement_completion_percent": 0.0,
-      "last_played": "2026-12-03T13:02:57+00:00",
-      "activity_status": "unknown",
+      "achievement_completion_percent": 2.0,
+      "last_played": "2026-12-19T07:47:12+00:00",
+      "activity_status": "played",
       "source_url": "https://www.exophase.com/game/plants-vs-zombies-replanted-apple/achievements/#5315278",
       "igdb_url": null,
       "artwork": null
