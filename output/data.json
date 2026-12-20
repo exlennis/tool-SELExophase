@@ -2,10 +2,10 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-12-19T16:45:10+00:00",
-    "source_retrieved_at": "2026-12-19T16:45:09+00:00",
+    "last_updated": "2026-12-20T17:01:41+00:00",
+    "source_retrieved_at": "2026-12-20T17:01:41+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "69f4b194029fb716482da01bd080ced8b01ee30119d7615fcccff6c005137446",
+    "snapshot_sha256": "b0c4da7d676b6e8638b0a13ab36a073ada5bd30b662374342e2b6be3cee0bd52",
     "total_games": 322,
     "total_known_hours": 3492.967,
     "unknown_playtime_count": 237,
