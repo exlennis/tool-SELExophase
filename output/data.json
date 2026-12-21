@@ -2,12 +2,12 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-12-20T17:01:41+00:00",
-    "source_retrieved_at": "2026-12-20T17:01:41+00:00",
+    "last_updated": "2026-12-21T20:55:35+00:00",
+    "source_retrieved_at": "2026-12-21T20:55:34+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "b0c4da7d676b6e8638b0a13ab36a073ada5bd30b662374342e2b6be3cee0bd52",
+    "snapshot_sha256": "3f9913352853dee7d01d3ac64bd37fa995607cec0efe247efb03e8a53083bcd5",
     "total_games": 322,
-    "total_known_hours": 3492.967,
+    "total_known_hours": 3497.683,
     "unknown_playtime_count": 237,
     "played_evidence_count": 181
   },
@@ -103,8 +103,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 16540,
-      "hours": 275.667,
+      "playtime_minutes": 16717,
+      "hours": 278.617,
       "earned_awards": 54,
       "total_awards": 56,
       "achievement_completion_percent": 96.0,
@@ -285,8 +285,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 4246,
-      "hours": 70.767,
+      "playtime_minutes": 4251,
+      "hours": 70.85,
       "earned_awards": 50,
       "total_awards": 50,
       "achievement_completion_percent": 100.0,
@@ -365,8 +365,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 1839,
-      "hours": 30.65,
+      "playtime_minutes": 1939,
+      "hours": 32.317,
       "earned_awards": 46,
       "total_awards": 49,
       "achievement_completion_percent": 93.0,
@@ -446,8 +446,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 1032,
-      "hours": 17.2,
+      "playtime_minutes": 1033,
+      "hours": 17.217,
       "earned_awards": 67,
       "total_awards": 121,
       "achievement_completion_percent": 55.0,
@@ -1069,7 +1069,7 @@
       "playtime_minutes": 4,
       "hours": 0.067,
       "earned_awards": 0,
-      "total_awards": 73,
+      "total_awards": 72,
       "achievement_completion_percent": 0.0,
       "last_played": "2026-10-14T22:28:48+00:00",
       "activity_status": "played",
