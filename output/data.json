@@ -2,12 +2,12 @@
   "schema": "selfexophase-telemetry/v1",
   "metadata": {
     "player_id": "5143228",
-    "last_updated": "2026-12-21T20:55:35+00:00",
-    "source_retrieved_at": "2026-12-21T20:55:34+00:00",
+    "last_updated": "2026-12-25T05:12:15+00:00",
+    "source_retrieved_at": "2026-12-25T05:12:15+00:00",
     "source_mode": "live",
-    "snapshot_sha256": "3f9913352853dee7d01d3ac64bd37fa995607cec0efe247efb03e8a53083bcd5",
+    "snapshot_sha256": "f5d2effb6c0d9078e0fb17c59036a36dda9bfbbe5cc60d696066bef37700103b",
     "total_games": 322,
-    "total_known_hours": 3497.683,
+    "total_known_hours": 3521.6,
     "unknown_playtime_count": 237,
     "played_evidence_count": 181
   },
@@ -22,12 +22,12 @@
         "Switch",
         "Switch 2"
       ],
-      "playtime_minutes": 29083,
-      "hours": 484.717,
+      "playtime_minutes": 29173,
+      "hours": 486.217,
       "earned_awards": 0,
       "total_awards": 0,
       "achievement_completion_percent": 0,
-      "last_played": "2024-08-25T10:32:55+00:00",
+      "last_played": "2026-12-19T08:12:29+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/#5315298",
       "igdb_url": "https://www.igdb.com/games/the-legend-of-zelda-tears-of-the-kingdom",
@@ -62,12 +62,12 @@
       "platforms": [
         "Switch"
       ],
-      "playtime_minutes": 25864,
-      "hours": 431.067,
+      "playtime_minutes": 25914,
+      "hours": 431.9,
       "earned_awards": 0,
       "total_awards": 0,
       "achievement_completion_percent": 0,
-      "last_played": "2026-01-19T16:15:50+00:00",
+      "last_played": "2026-12-07T22:19:32+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/pokemon-violet-nintendo/#5315298",
       "igdb_url": "https://www.igdb.com/games/pokemon-violet",
@@ -83,8 +83,8 @@
         "Switch",
         "Switch 2"
       ],
-      "playtime_minutes": 21321,
-      "hours": 355.35,
+      "playtime_minutes": 21736,
+      "hours": 362.267,
       "earned_awards": 0,
       "total_awards": 0,
       "achievement_completion_percent": 0,
@@ -103,8 +103,8 @@
       "platforms": [
         "Steam"
       ],
-      "playtime_minutes": 16717,
-      "hours": 278.617,
+      "playtime_minutes": 16723,
+      "hours": 278.717,
       "earned_awards": 54,
       "total_awards": 56,
       "achievement_completion_percent": 96.0,
@@ -124,12 +124,12 @@
         "Switch",
         "Switch 2"
       ],
-      "playtime_minutes": 14326,
-      "hours": 238.767,
+      "playtime_minutes": 14704,
+      "hours": 245.067,
       "earned_awards": 0,
       "total_awards": 0,
       "achievement_completion_percent": 0,
-      "last_played": "2026-10-26T14:18:25+00:00",
+      "last_played": "2026-12-15T10:11:31+00:00",
       "activity_status": "played",
       "source_url": "https://www.exophase.com/game/the-legend-of-zelda-breath-of-the-wild-nintendo/#5315298",
       "igdb_url": "https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild",
@@ -217,6 +217,26 @@
       "artwork": "output/art/nintendo-ee8gd6d-f5e87661a3399b5e22064dca.png"
     },
     {
+      "id": "5315298:522896",
+      "source_player_id": "5315298",
+      "source_game_id": "522896",
+      "title": "Pokémon Legends: Arceus",
+      "service": "nintendo",
+      "platforms": [
+        "Switch"
+      ],
+      "playtime_minutes": 5922,
+      "hours": 98.7,
+      "earned_awards": 0,
+      "total_awards": 0,
+      "achievement_completion_percent": 0,
+      "last_played": "2026-12-07T19:53:36+00:00",
+      "activity_status": "played",
+      "source_url": "https://www.exophase.com/game/pokemon-legends-arceus-nintendo/#5315298",
+      "igdb_url": "https://www.igdb.com/games/pokemon-legends-arceus",
+      "artwork": "output/art/nintendo-j01ebb3-f5e87661a3399b5e22064dca.png"
+    },
+    {
       "id": "5143229:473315",
       "source_player_id": "5143229",
       "source_game_id": "473315",
@@ -235,26 +255,6 @@
       "source_url": "https://www.exophase.com/game/hogwarts-legacy-steam/achievements/#5143229",
       "igdb_url": "https://www.igdb.com/games/hogwarts-legacy",
       "artwork": "output/art/steam-b86b301-2db80f92db17656a8b58268f.png"
-    },
-    {
-      "id": "5315298:522896",
-      "source_player_id": "5315298",
-      "source_game_id": "522896",
-      "title": "Pokémon Legends: Arceus",
-      "service": "nintendo",
-      "platforms": [
-        "Switch"
-      ],
-      "playtime_minutes": 5440,
-      "hours": 90.667,
-      "earned_awards": 0,
-      "total_awards": 0,
-      "achievement_completion_percent": 0,
-      "last_played": "2026-01-19T15:50:29+00:00",
-      "activity_status": "played",
-      "source_url": "https://www.exophase.com/game/pokemon-legends-arceus-nintendo/#5315298",
-      "igdb_url": "https://www.igdb.com/games/pokemon-legends-arceus",
-      "artwork": "output/art/nintendo-j01ebb3-f5e87661a3399b5e22064dca.png"
     },
     {
       "id": "5315298:522755",
@@ -586,8 +586,8 @@
       "platforms": [
         "Switch"
       ],
-      "playtime_minutes": 496,
-      "hours": 8.267,
+      "playtime_minutes": 510,
+      "hours": 8.5,
       "earned_awards": 0,
       "total_awards": 0,
       "achievement_completion_percent": 0,
@@ -609,7 +609,7 @@
       "playtime_minutes": 486,
       "hours": 8.1,
       "earned_awards": 0,
-      "total_awards": 67,
+      "total_awards": 70,
       "achievement_completion_percent": 0,
       "last_played": "2026-09-22T07:15:19+00:00",
       "activity_status": "played",
@@ -2934,7 +2934,7 @@
       "earned_awards": 0,
       "total_awards": 60,
       "achievement_completion_percent": 0.0,
-      "last_played": "2026-09-29T12:05:57+00:00",
+      "last_played": "2026-12-24T17:06:14+00:00",
       "activity_status": "unknown",
       "source_url": "https://www.exophase.com/game/dredge-apple-2/achievements/#5315278",
       "igdb_url": "https://www.igdb.com/games/dredge-plus",
